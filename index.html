@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Combinators Example</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>CSS Combinators</h1>
+
+    <!-- Descendant Combinator -->
+    <section class="descendant">
+        <h2>1. Descendant Combinator (space)</h2>
+        <div>
+            <p>This paragraph is inside a div inside section.</p>
+        </div>
+        <p>This paragraph is directly inside section.</p>
+    </section>
+
+    <!-- Child Combinator -->
+    <section class="child">
+        <h2>2. Child Combinator (>)</h2>
+        <div>
+            <p>This paragraph is a child of div.</p>
+            <span>
+                <p>This paragraph is inside a span inside a div (not direct child).</p>
+            </span>
+        </div>
+    </section>
+
+    <!-- Adjacent Sibling Combinator -->
+    <section class="adjacent">
+        <h2>3. Adjacent Sibling Combinator (+)</h2>
+        <h3>Heading 3</h3>
+        <p>This paragraph is right after h3 (adjacent sibling).</p>
+        <p>This paragraph is not adjacent to h3.</p>
+    </section>
+
+    <!-- General Sibling Combinator -->
+    <section class="general">
+        <h2>4. General Sibling Combinator (~)</h2>
+        <h4>Heading 4</h4>
+        <p>This paragraph is a general sibling of h4.</p>
+        <div>Another element</div>
+        <p>This is also a general sibling of h4.</p>
+    </section>
+
+</body>
+</html>

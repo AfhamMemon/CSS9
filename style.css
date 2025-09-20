@@ -1,0 +1,31 @@
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    padding: 20px;
+    background-color: #f5f5f5;
+}
+
+section {
+    border: 1px solid #ccc;
+    padding: 15px;
+    margin-bottom: 20px;
+    background-color: white;
+}
+
+.descendant div p {
+    color: blue;
+}
+
+.child div > p {
+    color: green;
+}
+
+.adjacent h3 + p {
+    color: orange;
+    font-weight: bold;
+}
+
+.general h4 ~ p {
+    color: purple;
+    font-style: italic;
+}
